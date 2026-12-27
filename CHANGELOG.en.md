@@ -14,19 +14,25 @@ This file records the user-visible changes of every **released** version.
 
 ## [Unreleased]
 
+## [0.0.0] - 2026-12-27
+
+Initial `v0.0.0` bootstrap release (`0.x` releases do not promise API stability).
+
 ### Added
 
-- pnpm workspace layout: `packages/contracts`, `packages/host`, `packages/client`, and the single published bundle at `packages/bundle`; each package typechecks and builds independently, and `tests/workspace.spec.ts` pins dependency direction and the absence of cycles.
-- `docs/reference/dsh-compatibility-matrix.md`: actual verification results, evidence scope, and unverified items for DSH `0.2.2-rc.1` / `0.2.2-rc.5`.
-- Renamed the project to `dsh-fusion-preset`: an out-of-tree plugin engineering base for heterogeneous Lead/Sidekick collaboration on DSH. It includes the three bundle rows (the `dsh-fusion-preset-compat` boot gate, the `dsh-fusion-preset-service` host service row, and the `dsh-fusion-preset-client` bare-package-name client-graph anchor), the host/client split build, the DSH compatibility code contract (exact-version allowlist, mixed/incomplete/unsupported verdicts, the `warn` upgrade lane), the composition smoke and pack gate, the CI / release / upgrade / diag workflows, lefthook local hooks, and the bilingual README / CHANGELOG.
-- Documentation baseline: requirements, architecture, acceptance, decisions, and the traceability matrix moved into the nine `docs/` sections; the roadmap records milestones M1–M9 and the AC / S acceptance gates.
+- Heterogeneous dual-agent collaboration plugin `dsh-fusion-preset` (Lead + Sidekick): shipped as an out-of-tree DSH bundle providing the `dsh-fusion-preset-compat` boot gate, `dsh-fusion-preset-service` host service, `dsh-fusion-preset-mode` native `fusion` / `fusion-sidekick` agent presets, and `dsh-fusion-preset-client` browser entry.
+- Private SQLite domain authority and durable state: session routing, isolated communication pool (Search/Query), scope-bound references and raw tool evidence index (`tool_evidence`), Global Plan / Criteria / Batch / Continuation / five handoff kinds, unified Effect Journal, single-writer lock, and cross-process recovery.
+- Native permissions and user control: informed approval (native `ask`), Global Stop and execution-generation withdrawal, Steering, conservative recovery, runtime fallback, non-nested sandbox enforcement, and role-level native Subagent restriction.
+- Native Web UI integration: dual-role workbench, Sidekick model/effort/reset controls, handoff disclosure row, Status Dock, and statistics view; bilingual README / CHANGELOG and documentation checks.
+- Release and supply-chain engineering: tag-driven `release.yml` pipeline, artifact receipt, CycloneDX 1.6 SBOM, tiered security audit gate, and the `v0.0.0` manual bootstrap sequence.
 
 ### Changed
 
-- Raised the minimum Node.js version for the plugin and development toolchain to `24.22.3`, which provides `DatabaseSync.serialize()` for SQLite pre-migration backups.
+- Updated supported DSH runtimes to the five exact releases `0.3.0-rc.1` through `0.3.0-rc.5` (development pin `0.3.0-rc.4`) on Cordis `4.2.1`; ended support for the `0.2.2` line.
+- Unified package and service identifiers to `dsh-fusion-preset` (`dshFusionPreset` / `dshFusionPresetCompat`, Connection channel `/dsh-fusion-preset`).
+- Minimum Node.js version for both the plugin and toolchain is `>=24.22.3`.
 
-- The DSH baseline is now a minimum target of `0.2.2-rc.1` and a development pin of `0.2.2-rc.5`, with Cordis `4.1.0` and Node `>=24.9.0`; the allowlist, peers, lockfile, CI matrix, upgrade script, and documentation moved together.
-- The published package is now built from `packages/bundle`; tsdown inlines the private workspace packages, so the tarball has no private-package runtime dependency. `pack:check` and the smokes inspect only that artifact.
-- The composition smoke now covers install, load, disable, and uninstall.
+### Known Limitations
 
-> Collaboration behavior is not implemented yet; `packages/host` and `packages/client` are still a runnable plugin skeleton. No collaboration capability or performance benefit is claimed before the M1 native-interface spikes (M1-A–D) pass.
+- `v0.0.0` is the one-time manual bootstrap release without npm provenance / trusted publisher (automated OIDC trusted publishing begins with `v0.0.1`).
+- Verification uses scripted test doubles within the recorded matrix; full three-platform 15-lane federated evidence applies only to `0.3.0-rc.4`.

@@ -33,46 +33,6 @@
       "link": "https://github.com/advisories/GHSA-w3gc-668g-rf8f"
     },
     {
-      "advisory": "GHSA-xjj6-f33q-929c",
-      "package": "undici",
-      "scope": "peer-host",
-      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-acp-app>@deepseek-ai/dsh-acp>@deepseek-ai/dsh-mcp-client>@deepseek-ai/dsh-subprocess>@deepseek-ai/dsh-http-proxy>undici",
-      "reason": "Pinned host @deepseek-ai/dsh@0.2.2-rc.5 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release; per DEC-M8F-01 the first release stays on rc.5). High denial of service via unhandled error on excessive content-encodings in the host network stack; highest-priority driver for the post-release 0.3.x host compatibility evaluation.",
-      "owner": "cherrchen",
-      "expiry": "2027-06-30",
-      "link": "https://github.com/advisories/GHSA-xjj6-f33q-929c"
-    },
-    {
-      "advisory": "GHSA-4w7w-5xrc-9h26",
-      "package": "undici",
-      "scope": "peer-host",
-      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-acp-app>@deepseek-ai/dsh-acp>@deepseek-ai/dsh-mcp-client>@deepseek-ai/dsh-subprocess>@deepseek-ai/dsh-http-proxy>undici",
-      "reason": "Pinned host @deepseek-ai/dsh@0.2.2-rc.5 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release; per DEC-M8F-01 the first release stays on rc.5). High cache poisoning and cross-user disclosure via cross-origin redirects in the host network stack; highest-priority driver for the post-release 0.3.x host compatibility evaluation.",
-      "owner": "cherrchen",
-      "expiry": "2027-06-30",
-      "link": "https://github.com/advisories/GHSA-4w7w-5xrc-9h26"
-    },
-    {
-      "advisory": "GHSA-2m5v-pch6-74hx",
-      "package": "undici",
-      "scope": "peer-host",
-      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-acp-app>@deepseek-ai/dsh-acp>@deepseek-ai/dsh-mcp-client>@deepseek-ai/dsh-subprocess>@deepseek-ai/dsh-http-proxy>undici",
-      "reason": "Pinned host @deepseek-ai/dsh@0.2.2-rc.5 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release; per DEC-M8F-01 the first release stays on rc.5). High TLS certificate validation bypass via dropped tls options in Agent in the host network stack; highest-priority driver for the post-release 0.3.x host compatibility evaluation.",
-      "owner": "cherrchen",
-      "expiry": "2027-06-30",
-      "link": "https://github.com/advisories/GHSA-2m5v-pch6-74hx"
-    },
-    {
-      "advisory": "GHSA-qrxm-fqhp-jwvm",
-      "package": "undici",
-      "scope": "peer-host",
-      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-acp-app>@deepseek-ai/dsh-acp>@deepseek-ai/dsh-mcp-client>@deepseek-ai/dsh-subprocess>@deepseek-ai/dsh-http-proxy>undici",
-      "reason": "Pinned host @deepseek-ai/dsh@0.2.2-rc.5 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release; per DEC-M8F-01 the first release stays on rc.5). High denial of service via TLS 1.2 certificate-changing renegotiation in the host network stack; highest-priority driver for the post-release 0.3.x host compatibility evaluation.",
-      "owner": "cherrchen",
-      "expiry": "2027-06-30",
-      "link": "https://github.com/advisories/GHSA-qrxm-fqhp-jwvm"
-    },
-    {
       "advisory": "GHSA-37g9-w4hg-h9qr",
       "package": "ws",
       "scope": "peer-host",
@@ -81,6 +41,236 @@
       "owner": "cherrchen",
       "expiry": "2027-06-30",
       "link": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr"
+    },
+    {
+      "advisory": "GHSA-25mm-r35j-6hgm",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-25mm-r35j-6hgm"
+    },
+    {
+      "advisory": "GHSA-343g-5v7x-x325",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-343g-5v7x-x325"
+    },
+    {
+      "advisory": "GHSA-3wwj-8j6r-q339",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-3wwj-8j6r-q339"
+    },
+    {
+      "advisory": "GHSA-46jr-4wx8-v453",
+      "package": "@modelcontextprotocol/server",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-cua-mcp>@modelcontextprotocol/server",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-46jr-4wx8-v453"
+    },
+    {
+      "advisory": "GHSA-4pf9-5fpx-xmr6",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"
+    },
+    {
+      "advisory": "GHSA-5qxq-cgm8-6j7r",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r"
+    },
+    {
+      "advisory": "GHSA-6wwr-g865-f46r",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Nested symlink target can escape node-tar extraction root",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-6wwr-g865-f46r"
+    },
+    {
+      "advisory": "GHSA-72fp-85cc-g945",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-72fp-85cc-g945"
+    },
+    {
+      "advisory": "GHSA-7c32-79xj-j3jp",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-7c32-79xj-j3jp"
+    },
+    {
+      "advisory": "GHSA-9239-v992-p74f",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-9239-v992-p74f"
+    },
+    {
+      "advisory": "GHSA-98v3-7xjr-fg83",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-98v3-7xjr-fg83"
+    },
+    {
+      "advisory": "GHSA-9hmx-4f52-v64x",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-9hmx-4f52-v64x"
+    },
+    {
+      "advisory": "GHSA-ffhw-4r4q-5cwv",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv"
+    },
+    {
+      "advisory": "GHSA-gvrf-jx37-rjv5",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5"
+    },
+    {
+      "advisory": "GHSA-hqgx-p3r3-2cfg",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg"
+    },
+    {
+      "advisory": "GHSA-jm63-cq47-j5jp",
+      "package": "@modelcontextprotocol/server",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-cua-mcp>@modelcontextprotocol/server",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). MCP  TypeScript server SDK: Shared transport or server instances delivered one HTTP client's messages to another",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-jm63-cq47-j5jp"
+    },
+    {
+      "advisory": "GHSA-jmj2-9c5q-vw73",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73"
+    },
+    {
+      "advisory": "GHSA-mhqm-9wj8-w7r4",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4"
+    },
+    {
+      "advisory": "GHSA-mpg7-vg3p-wc3m",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"
+    },
+    {
+      "advisory": "GHSA-qv2w-fc3h-pm27",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
+    },
+    {
+      "advisory": "GHSA-rgjp-p5j7-w36x",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x"
+    },
+    {
+      "advisory": "GHSA-wpwg-r92p-fjjh",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh"
+    },
+    {
+      "advisory": "GHSA-xm6h-2993-3ch9",
+      "package": "tar",
+      "scope": "peer-host",
+      "path": ".>@deepseek-ai/dsh>@deepseek-ai/dsh-base>@deepseek-ai/dsh-upstream-skills>tar",
+      "reason": "Pinned host @deepseek-ai/dsh@0.3.0-rc.4 transitive dependency (host-provided, not shipped in the tarball; the plugin cannot upgrade it independently; the upstream fix requires a host release). node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+      "owner": "cherrchen",
+      "expiry": "2027-06-30",
+      "link": "https://github.com/advisories/GHSA-xm6h-2993-3ch9"
     }
   ]
 }

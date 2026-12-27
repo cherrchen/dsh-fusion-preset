@@ -14,19 +14,25 @@
 
 ## [Unreleased]
 
+## [0.0.0] - 2026-12-27
+
+首个 `v0.0.0` bootstrap 版本（`0.x` 阶段不承诺 API 稳定性）。
+
 ### Added
 
-- pnpm workspace 工程结构：`packages/contracts`、`packages/host`、`packages/client` 与唯一发布包 `packages/bundle`；各包可独立 typecheck/build，`tests/workspace.spec.ts` 固定依赖方向与无环约束。
-- `docs/reference/dsh-compatibility-matrix.md`：记录 DSH `0.2.2-rc.1` / `0.2.2-rc.5` 的实际验证结果、证据范围与未验证项。
-- 项目定名 `dsh-fusion-preset`：DSH 异构双 Agent 协作插件（Lead + Sidekick）的 out-of-tree 插件工程。包含 bundle 三行（`dsh-fusion-preset-compat` 启动门禁、`dsh-fusion-preset-service` 宿主服务行、`dsh-fusion-preset-client` 裸包名 client 图锚点）、host/client 分半构建、DSH 兼容性代码契约（精确版本 allowlist、混装/缺包/不支持三态判定、`warn` 升级车道）、组合冒烟与打包门禁、CI / release / upgrade / diag 工作流、lefthook 本地钩子，以及双语 README / CHANGELOG。
-- 文档基线：需求、架构、验收、决策与追踪矩阵迁入 `docs/` 九分区，路线图记录 M1～M9 里程碑与 AC / S 验收门槛。
+- 异构双 Agent 协作插件 `dsh-fusion-preset`（Lead + Sidekick）：以 out-of-tree DSH bundle 形式提供 `dsh-fusion-preset-compat` 启动门禁、`dsh-fusion-preset-service` 宿主服务、`dsh-fusion-preset-mode` 原生 `fusion` / `fusion-sidekick` agent preset 与 `dsh-fusion-preset-client` 浏览器端入口。
+- 私有 SQLite 领域权威与持久化状态：覆盖会话路由、通信池（Search/Query）、作用域引用与原始工具证据索引（`tool_evidence`）、Global Plan / Criteria / Batch / Continuation / 五类 Handoff、统一 Effect Journal、单写者锁与跨进程恢复。
+- 原生权限与用户控制：独立审批（原生 `ask`）、Global Stop 与执行代际收敛、Steering、保守恢复、Runtime 兜底及非嵌套 Sandbox 强制；角色级 Native Subagent 封禁。
+- 原生 Web UI 集成：双角色工作台、Sidekick 模型/推理强度/重置配置、交接与报告披露行、Status Dock 及统计信息展示；完整双语 README / CHANGELOG 与文档校验。
+- 发布与供应链工程：tag 驱动 `release.yml` 流水线、artifact receipt、CycloneDX 1.6 SBOM、分层安全审计门禁与 `v0.0.0` 手动 bootstrap 流程。
 
 ### Changed
 
-- 插件与开发工具链的 Node.js 最低版本升至 `24.22.3`，覆盖 SQLite 迁移前备份所需的 `DatabaseSync.serialize()`。
+- DSH 运行时支持范围更新为 `0.3.0-rc.1` 至 `0.3.0-rc.5` 五个精确版本（开发 Pin 为 `0.3.0-rc.4`），Cordis `4.2.1`；停止支持 `0.2.2` 全线。
+- 包名与服务标识统一为 `dsh-fusion-preset`（服务名 `dshFusionPreset` / `dshFusionPresetCompat`，Connection 通道 `/dsh-fusion-preset`）。
+- 插件与开发工具链最低 Node.js 版本为 `>=24.22.3`。
 
-- DSH 基线调整为最低目标 `0.2.2-rc.1`、开发 Pin `0.2.2-rc.5`，Cordis `4.1.0`，Node `>=24.9.0`；同步 allowlist、peer、lockfile、CI 矩阵、升级脚本与文档。
-- 发布包改为由 `packages/bundle` 构建；tsdown 将私有 workspace 包内联，tarball 不再依赖私有包；`pack:check` 与冒烟只针对该产物。
-- 组合冒烟扩展为安装、加载、禁用、卸载四个生命周期阶段。
+### Known Limitations
 
-> 协作功能尚未实现；`packages/host` 与 `packages/client` 仍为可运行的插件骨架。M1 原生接口 Spike（M1-A～D）通过前，不承诺任何协作能力或性能收益。
+- `v0.0.0` 为一次性手动 bootstrap 首发版本，无 npm provenance / trusted publisher（后续 `v0.0.1` 起走全自动 OIDC trusted publishing）。
+- 仅在已记录的平台与测试替身矩阵内验证；`0.3.0-rc.1`～`rc.5` 中完整三平台 15-lane 联合证据仅属于 `0.3.0-rc.4`。
